@@ -1,0 +1,10 @@
+{
+  "private": true,
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "@nx/devkit": "21.5.3",
+    "nx": "21.5.3"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "private": true,
+  "workspaces": [
+    "nx-21.5.3",
+    "nx-later-than-21.5.3"
+  ],
+  "scripts": {
+    "start": "npm run start --workspaces"
+  }
+}
